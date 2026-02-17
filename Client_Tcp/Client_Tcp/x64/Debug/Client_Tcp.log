@@ -1,0 +1,4 @@
+﻿  Client_Tcp.cpp
+C:\Users\Взрослая академия\Documents\Nakonechnyy\Client_Tcp\Client_Tcp\Client_Tcp.cpp(34,38): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Взрослая академия\Documents\Nakonechnyy\Client_Tcp\Client_Tcp\Client_Tcp.cpp(39,35): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+  Client_Tcp.vcxproj -> C:\Users\Взрослая академия\Documents\Nakonechnyy\Client_Tcp\x64\Debug\Client_Tcp.exe
